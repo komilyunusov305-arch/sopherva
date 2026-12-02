@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "/api/lead"
+  to = "/.netlify/functions/lead"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/turnstile-config"
+  to = "/.netlify/functions/turnstile-config"
+  status = 200
+  force = true
